@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Resume — Dr. Sarabjeet Kaur Bedi</title>
-<meta name="description" content="Resume of Dr. Sarabjeet Kaur Bedi, Ph.D. Economics: AI model training and evaluation at Mercor and Snorkel; Adjunct Associate Professor of Economics, Austin Community College.">
+<meta name="description" content="Resume of Dr. Sarabjeet Kaur Bedi, Ph.D. Economics: AI model training and evaluation at Handshake AI, Mercor and Snorkel; Adjunct Associate Professor of Economics, Austin Community College.">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Resume — Dr. Sarabjeet Kaur Bedi">
-<meta property="og:description" content="Ph.D. Economics. AI model training and evaluation at Mercor and Snorkel; 17+ years teaching economics.">
+<meta property="og:description" content="Ph.D. Economics. AI model training and evaluation at Handshake AI, Mercor and Snorkel; 17+ years teaching economics.">
 <meta property="og:url" content="https://sksaggi01-debug.github.io/resume.html">
 <meta property="og:image" content="https://sksaggi01-debug.github.io/assets/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -35,6 +35,9 @@ h2{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ac
 .comp b{font-weight:600}
 @media (max-width:640px){.comp{grid-template-columns:1fr}}
 .job{margin:12px 0 4px;page-break-inside:avoid}
+.job.long{page-break-inside:auto}
+.jh,.sub{break-after:avoid;page-break-after:avoid}
+li{break-inside:avoid}
 .jh{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
 .jt{font-weight:600;font-size:14.5px}
 .jt .org{color:var(--accent)}
@@ -68,49 +71,56 @@ li{margin:0 0 3px}
 </header>
 
 <h2>Professional Summary</h2>
-<p class="sum">Economics Ph.D. who trains and tests frontier AI models. At Mercor, I author difficulty-gated economics tasks and judge pairs of model text and image outputs. At Snorkel, I have 100+ approved graduate-level benchmark questions and review peers’ items, LLM critiques and other reviewers’ verdicts. Seventeen years of teaching micro, macro, international and managerial economics inform where I look for reasoning failures. A worked sample of each assignment type is linked below.</p>
+<p class="sum">Economics Ph.D. who trains and tests frontier AI models. Most recently at Handshake AI, I wrote 47 research-level economics prompts (94% cleared quality control first time) and reviewed long-form model responses. At Mercor, I author difficulty-gated economics tasks and judge pairs of model text and image outputs. At Snorkel, I have 100+ approved graduate-level benchmark questions and review peers’ items, LLM critiques and other reviewers’ verdicts. Seventeen years of teaching economics inform where I look for reasoning failures. A worked sample of each assignment type is linked below.</p>
 
 <h2>Core Competencies</h2>
 <div class="comp">
   <b>AI model evaluation</b><span>Pairwise text and image preference judgments · rubric-based scoring for RLHF · failure-mode diagnosis</span>
-  <b>Task &amp; benchmark authoring</b><span>Single-verifiable-answer tasks · 10-option graduate MCQs · rationales, citations and calibration</span>
+  <b>Task &amp; benchmark authoring</b><span>Research-level theory prompts · single-verifiable-answer tasks · 10-option graduate MCQs · rationales, citations and calibration</span>
   <b>Review &amp; adjudication</b><span>Independent solving of peer items · LLM critique review · adjudication of reviewer verdicts</span>
-  <b>Economics domains</b><span>Micro · Macro · Game theory and mechanism design · IO · Public · Labor · Behavioral · Trade</span>
+  <b>Economics domains</b><span>Micro · Macro · Game theory and mechanism design · Social choice · Political economy · IO · Public · Labor · Behavioral · Trade</span>
   <b>Data &amp; analytics</b><span>Business Analytics (HBS CORe) · Data Analytics for Managers (MichiganX) · FRED and BEA data</span>
 </div>
 
 <h2>AI Model Training &amp; Evaluation</h2>
-<div class="job">
+<div class="job long">
+  <div class="jh"><div class="jt">Economics Expert Contributor — Research-Level AI Evaluation · <span class="org">Handshake AI</span></div><div class="jd">Nov 2026 – Dec 2026</div></div>
+  <div class="sub">Research prompt authoring and long-form response review <a href="work-samples/research-prompt-review.html">Sample →</a></div>
+  <ul>
+    <li>Wrote 47 research-level prompts across nine theory fields (28 built on recent arXiv papers), each requiring an original proposition with proof, a defended welfare criterion and a verdict with reversal conditions.</li>
+    <li>44 of 47 cleared quality control on first submission (94%); rewrote and resubmitted all 3 returned.</li>
+    <li>Reviewed pairs of 2,000+ word model responses: about eleven inline comments each, a rationale and a 7-point preference.</li>
+  </ul>
+</div>
+
+<div class="job long">
   <div class="jh"><div class="jt">Economics Expert — AI Model Training &amp; Evaluation · <span class="org">Mercor</span></div><div class="jd">Oct 2025 – Present</div></div>
   <div class="sub">Prompt &amp; task generation <a href="work-samples/task-authoring.html">Sample →</a></div>
   <ul>
     <li>Design and author original multi-step economics tasks in microeconomics, macroeconomics, game theory, international trade and industrial organization to train and benchmark frontier models.</li>
     <li>Build each task to a single verifiable answer with a reference solution, concept tags, a step-by-step chain of reasoning and a grading rubric, engineered so frontier models reach a wrong final answer.</li>
-    <li>Authored and submitted multiple original evaluation tasks for an active Mercor economics model-training project.</li>
   </ul>
   <div class="sub">Pairwise response comparison <a href="work-samples/pairwise-text.html">Sample →</a></div>
   <ul>
-    <li>On a second, now-concluded project, compared pairs of LLM responses to complex economics prompts, ranking them on correctness, instruction-following, hallucination and reasoning quality.</li>
-    <li>Recomputed every figure and tested every claim before judging; scored outputs against rubrics whose feedback informs RLHF pipelines.</li>
+    <li>Compared pairs of LLM responses to complex economics prompts on correctness, instruction-following, hallucination and reasoning, recomputing every figure first; scored outputs against rubrics for RLHF.</li>
   </ul>
   <div class="sub">Pairwise image comparison <a href="work-samples/pairwise-image.html">Sample →</a></div>
   <ul>
-    <li>Compare pairs of generated images from one prompt (Prefer A / Prefer B / Both good / Both bad) on prompt fidelity, rendered text, composition, artifacts and coherence, with a rationale for every rating.</li>
-    <li>Collaborate asynchronously with AI researchers and engineers, flagging failure modes and recommending improvements to training-data quality.</li>
+    <li>Compare pairs of generated images on prompt fidelity, rendered text and coherence, with a rationale.</li>
   </ul>
 </div>
 
-<div class="job">
+<div class="job long">
   <div class="jh"><div class="jt">Expert Contributor and Reviewer — Economics · <span class="org">Snorkel</span></div><div class="jd">May 2026 – Present</div></div>
   <div class="sub">Benchmark Q&amp;A generation and peer review <a href="work-samples/benchmark-question.html">Sample →</a></div>
   <ul>
     <li>Authored 100+ approved graduate-level economics questions for an LLM benchmark, each with ten full-sentence answer choices, a worked rationale, verified citations and calibration metadata.</li>
-    <li>Coverage includes public economics, labor, industrial organization, game theory (Bayesian Nash equilibria under incomplete information), mechanism design, social choice and behavioral economics; rebuild items that fail difficulty screening by hardening the reasoning chain.</li>
-    <li>Solve peers’ submissions independently before reading the key; check relevance, self-containment, originality, correctness and answer-choice distinctness; accept, request revision or reject.</li>
+    <li>Coverage: public, labor, IO, game theory, mechanism design, social choice, behavioral.</li>
+    <li>Solve peers’ items before reading the key; accept, request revision or reject.</li>
   </ul>
   <div class="sub">LLM response review and adjudication <a href="work-samples/llm-review-adjudication.html">Sample →</a></div>
   <ul>
-    <li>Assess whether LLM-generated critiques of economics tasks are correct, whether the original task stands, and whether proposed alternate tasks are valid improvements.</li>
+    <li>Assess whether LLM critiques of economics tasks are correct and whether proposed alternate tasks are valid improvements.</li>
     <li>Adjudicate other reviewers’ verdicts against project standards, weighing the reasoning rather than the majority.</li>
   </ul>
 </div>

@@ -9,6 +9,7 @@ Economics Ph.D. with 17+ years of teaching. I write and review graduate-level ec
 | Folder | What it holds |
 |---|---|
 | `work-samples/` | One detailed sample per assignment type: task authoring, pairwise text evaluation, pairwise image evaluation, benchmark question writing with peer review, and LLM response review with adjudication. |
+| `work-samples/research-prompt-review.html` | Recent work: research-level economics prompts and paired long-form response review (Handshake AI), with a sample prompt written for this portfolio. |
 | `ai-evaluation/` | Short problems with planted traps and an annotated review of a model response. |
 | `games/econ-arcade/` | Ten multiplayer macro games (ECON 2301) with an instructor guide and a network connection test. |
 | `games/` | Cedar Flats Money Machine, Market Movers, Elasticity Lab, Oligopoly Payoff Matrix. |
